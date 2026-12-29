@@ -1,0 +1,306 @@
+{
+  "components": {
+    "gzmtr-line-icon": {
+      "id": "gzmtr-line-icon",
+      "path": "./src/gzmtr/line-icon/line-icon.stories.tsx",
+      "name": "LineIconComponent",
+      "description": "Renders a GZMTR line badge, selecting a number, span, or text layout from the supplied names. Accepts SVG `<g>` props and a group ref.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NamedExoticComponent",
+        "exportName": "default",
+        "filePath": "src/gzmtr/line-icon/line-icon.tsx",
+        "props": {
+          "zhName": {
+            "name": "zhName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Chinese line name; used to select the badge layout.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineIconProps",
+              "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineIconProps",
+                "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+              }
+            ]
+          },
+          "enName": {
+            "name": "enName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "English line name shown beneath the Chinese name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineIconProps",
+              "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineIconProps",
+                "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+              }
+            ]
+          },
+          "foregroundColour": {
+            "name": "foregroundColour",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "MonoColour.black | MonoColour.white",
+              "value": [
+                {
+                  "value": "\"#000\""
+                },
+                {
+                  "value": "\"#fff\""
+                }
+              ]
+            },
+            "description": "Colour used for the line-name text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineIconProps",
+              "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineIconProps",
+                "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+              }
+            ]
+          },
+          "backgroundColour": {
+            "name": "backgroundColour",
+            "required": true,
+            "type": {
+              "name": "`#${string}`"
+            },
+            "description": "Badge background colour.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineIconProps",
+              "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineIconProps",
+                "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+              }
+            ]
+          },
+          "passed": {
+            "name": "passed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Renders the badge text in the passed/greyed-out style.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineIconProps",
+              "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineIconProps",
+                "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+              }
+            ]
+          },
+          "spanDigits": {
+            "name": "spanDigits",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Spans the leading digits across the badge for supported line-name layouts.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineIconProps",
+              "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineIconProps",
+                "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+              }
+            ]
+          },
+          "classNames": {
+            "name": "classNames",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<LineIconSelector, string | undefined>>"
+            },
+            "description": "Class names for the outer group, digits, Chinese name, and English name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineIconProps",
+              "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineIconProps",
+                "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+              }
+            ]
+          },
+          "textProps": {
+            "name": "textProps",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<TextElementSelector, Omit<SVGProps<SVGTextElement>, \"className\">>>"
+            },
+            "description": "SVG text props for the digits, Chinese name, and English name, respectively.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LineIconProps",
+              "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LineIconProps",
+                "fileName": "src/gzmtr/line-icon/line-icon.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "SVGAttributes",
+              "DOMAttributes",
+              "AriaAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 488
+          }
+        ]
+      },
+      "argTypes": {
+        "zhName": {
+          "name": "zhName",
+          "description": "Chinese line name; used to select the badge layout.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "enName": {
+          "name": "enName",
+          "description": "English line name shown beneath the Chinese name.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "foregroundColour": {
+          "name": "foregroundColour",
+          "description": "Colour used for the line-name text.",
+          "type": {
+            "required": true,
+            "raw": "MonoColour.black | MonoColour.white",
+            "name": "enum",
+            "value": [
+              "#000",
+              "#fff"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"#000\" | \"#fff\""
+            }
+          }
+        },
+        "backgroundColour": {
+          "name": "backgroundColour",
+          "description": "Badge background colour.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "`#${string}`"
+          },
+          "table": {
+            "type": {
+              "summary": "`#${string}`"
+            }
+          }
+        },
+        "passed": {
+          "name": "passed",
+          "description": "Renders the badge text in the passed/greyed-out style.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "spanDigits": {
+          "name": "spanDigits",
+          "description": "Spans the leading digits across the badge for supported line-name layouts.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "classNames": {
+          "name": "classNames",
+          "description": "Class names for the outer group, digits, Chinese name, and English name.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<LineIconSelector, string | undefined>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<LineIconSelector, string | undefined>>"
+            }
+          }
+        },
+        "textProps": {
+          "name": "textProps",
+          "description": "SVG text props for the digits, Chinese name, and English name, respectively.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<TextElementSelector, Omit<SVGProps<SVGTextElement>, \"className\">>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<TextElementSelector, Omit<SVGProps<SVGTextElement>, \"className\">>>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

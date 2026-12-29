@@ -1,0 +1,373 @@
+{
+  "components": {
+    "fmetro-station-number": {
+      "id": "fmetro-station-number",
+      "path": "./src/fmetro/station-icon/station-number.stories.tsx",
+      "name": "StationNumberComponent",
+      "description": "Renders an FMetro station badge with optional line and station numbers. Accepts SVG `<g>` props and a ref to the outer group.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ForwardRefExoticComponent",
+        "exportName": "default",
+        "filePath": "src/fmetro/station-icon/station-number.tsx",
+        "props": {
+          "lineNum": {
+            "name": "lineNum",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional line number shown on the left side of the badge.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "stnNum": {
+            "name": "stnNum",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional station number shown on the right side of the badge.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "strokeColour": {
+            "name": "strokeColour",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Station outline colour. Required even when rendering a filled badge.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "passed": {
+            "name": "passed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Renders the badge as passed (greyed out).",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "Badge scale: `sm` is 0.7×, `md` (default) is 1×, and `lg` is 1.6×.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "classNames": {
+            "name": "classNames",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<StationNumberSelector, string | undefined>>"
+            },
+            "description": "Class names for the outer group and number text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "textProps": {
+            "name": "textProps",
+            "required": false,
+            "type": {
+              "name": "Omit<SVGProps<SVGTextElement>, \"className\">"
+            },
+            "description": "SVG text props applied to both line and station number elements.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "bolderBorder": {
+            "name": "bolderBorder",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Uses the thicker border style used by Rail Map Generator.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "alwaysShowColouredBorder": {
+            "name": "alwaysShowColouredBorder",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Keeps the station colour on the border when `passed` is true.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          },
+          "useSameScale": {
+            "name": "useSameScale",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Matches the line-number scale to the station-number scale when both fit within two characters.",
+            "defaultValue": null,
+            "parent": {
+              "name": "GenericStationNumberProps",
+              "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GenericStationNumberProps",
+                "fileName": "src/gzmtr/station-icon/generic-station-number.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "SVGAttributes",
+              "DOMAttributes",
+              "AriaAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 488
+          }
+        ]
+      },
+      "argTypes": {
+        "lineNum": {
+          "name": "lineNum",
+          "description": "Optional line number shown on the left side of the badge.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "stnNum": {
+          "name": "stnNum",
+          "description": "Optional station number shown on the right side of the badge.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "strokeColour": {
+          "name": "strokeColour",
+          "description": "Station outline colour. Required even when rendering a filled badge.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "passed": {
+          "name": "passed",
+          "description": "Renders the badge as passed (greyed out).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Badge scale: `sm` is 0.7×, `md` (default) is 1×, and `lg` is 1.6×.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            }
+          }
+        },
+        "classNames": {
+          "name": "classNames",
+          "description": "Class names for the outer group and number text.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<StationNumberSelector, string | undefined>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<StationNumberSelector, string | undefined>>"
+            }
+          }
+        },
+        "textProps": {
+          "name": "textProps",
+          "description": "SVG text props applied to both line and station number elements.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<SVGProps<SVGTextElement>, \"className\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<SVGProps<SVGTextElement>, \"className\">"
+            }
+          }
+        },
+        "bolderBorder": {
+          "name": "bolderBorder",
+          "description": "Uses the thicker border style used by Rail Map Generator.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "alwaysShowColouredBorder": {
+          "name": "alwaysShowColouredBorder",
+          "description": "Keeps the station colour on the border when `passed` is true.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "useSameScale": {
+          "name": "useSameScale",
+          "description": "Matches the line-number scale to the station-number scale when both fit within two characters.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}
